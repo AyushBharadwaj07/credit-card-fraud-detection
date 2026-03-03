@@ -1,0 +1,6 @@
+i)pandas
+ii)numpy
+iii)matplotlib
+iv)seaborn
+v)scikit-learn
+vi)imbalanced-learn
